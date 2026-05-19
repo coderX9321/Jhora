@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Jhora</string>
+    <string name="delete_content_description">Delete</string>
+    <string name="tap_to_delete_content_description">Tap to delete</string>
+    <string name="quick_add_title">Quick Add</string>
+    <string name="item_details_label">Item details (e.g. 2kg Potato)</string>
+    <string name="add_button">Add</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="list_empty_title">List is empty</string>
+    <string name="list_empty_subtitle">Add items to start shopping</string>
+    <string name="share_list_content_description">Share List</string>
+    <string name="add_item_content_description">Add Item</string>
+    <string name="share_jhora_list_title">Share Jhora List</string>
+    <string name="could_not_share_list_error">Could not share list</string>
+</resources>
